@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-11-27T21:53:27+00:00",
+ "actualizado": "2026-12-01T03:43:44+00:00",
  "licitaciones": {
   "cnv:3571104": {
    "id": "3571104",
@@ -7181,7 +7181,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-10-19T20:59:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "a3:-936": {
@@ -7827,7 +7827,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-10-23T19:48:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "cnv:202610231946-fideicomiso-financiero-aysa-i": {
@@ -7865,7 +7865,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-10-23T19:46:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "cnv:202610261503-fideicomiso-financiero-total-assets-vi": {
@@ -7903,7 +7903,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-10-26T15:03:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "cnv:202610261503-fideicomiso-financiero-total-assets-vii": {
@@ -7941,7 +7941,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-10-26T15:03:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "cnv:3584238": {
@@ -8701,7 +8701,7 @@
    "fecha_liquidacion": "2026-11-04T03:00:00+00:00",
    "fecha_vencimiento": "2027-11-04T03:00:00+00:00",
    "fecha_modificacion": "2026-11-04T17:08:32+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.9993
   },
   "a3:-1023": {
@@ -8739,7 +8739,7 @@
    "fecha_liquidacion": "2026-11-04T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-04T03:00:00+00:00",
    "fecha_modificacion": "2026-11-04T17:08:43+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "a3:-1028": {
@@ -8777,7 +8777,7 @@
    "fecha_liquidacion": "2026-11-04T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-04T03:00:00+00:00",
    "fecha_modificacion": "2026-11-02T20:24:24+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "cnv:202611021216-invernea-proteina-pyme-serie-4": {
@@ -8815,7 +8815,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-02T12:16:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "cnv:202611021214-invernea-proteina-pyme-serie-3": {
@@ -8853,7 +8853,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-02T12:14:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "cnv:202611021213-invernea-proteina-pyme-serie-2": {
@@ -8891,7 +8891,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-02T12:13:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "cnv:202611021212-invernea-proteina-pyme-serie-i": {
@@ -8929,7 +8929,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-02T12:12:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "cnv:202611021211-fideicomiso-financiero-invernea-ganadero": {
@@ -8967,7 +8967,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-02T12:11:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "cnv:3588437": {
@@ -9157,7 +9157,7 @@
    "fecha_liquidacion": "2026-11-05T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-05T03:00:00+00:00",
    "fecha_modificacion": "2026-11-04T14:46:24+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "a3:-1026": {
@@ -9195,7 +9195,7 @@
    "fecha_liquidacion": "2026-11-05T03:00:00+00:00",
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-03T21:21:45+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1030": {
@@ -9233,7 +9233,7 @@
    "fecha_liquidacion": "2026-11-05T03:00:00+00:00",
    "fecha_vencimiento": "2029-11-05T03:00:00+00:00",
    "fecha_modificacion": "2026-11-03T21:44:46+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 3.0007
   },
   "a3:-1032": {
@@ -9271,7 +9271,7 @@
    "fecha_liquidacion": "2026-11-05T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-06T03:00:00+00:00",
    "fecha_modificacion": "2026-11-03T21:05:49+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0041
   },
   "cnv:3588033": {
@@ -9385,7 +9385,7 @@
    "fecha_liquidacion": "2026-11-05T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-05T03:00:00+00:00",
    "fecha_modificacion": "2026-11-03T21:38:53+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "a3:-999": {
@@ -9423,7 +9423,7 @@
    "fecha_liquidacion": "2026-11-05T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-05T03:00:00+00:00",
    "fecha_modificacion": "2026-11-04T20:18:07+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "a3:-1031": {
@@ -9461,7 +9461,7 @@
    "fecha_liquidacion": "2026-11-05T03:00:00+00:00",
    "fecha_vencimiento": "2027-11-05T03:00:00+00:00",
    "fecha_modificacion": "2026-11-06T17:49:15+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.9993
   },
   "cnv:3585142": {
@@ -9575,7 +9575,7 @@
    "fecha_liquidacion": "2026-11-05T03:00:00+00:00",
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-04T20:40:09+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1033": {
@@ -9613,7 +9613,7 @@
    "fecha_liquidacion": "2026-11-11T03:00:00+00:00",
    "fecha_vencimiento": "2027-11-05T03:00:00+00:00",
    "fecha_modificacion": "2026-11-05T20:35:05+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.9829
   },
   "a3:-1041": {
@@ -9651,7 +9651,7 @@
    "fecha_liquidacion": "2026-11-11T03:00:00+00:00",
    "fecha_vencimiento": "2027-02-24T03:00:00+00:00",
    "fecha_modificacion": "2026-11-05T20:48:33+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.2875
   },
   "cnv:3591220": {
@@ -9727,7 +9727,7 @@
    "fecha_liquidacion": "2026-11-13T03:00:00+00:00",
    "fecha_vencimiento": "2027-01-15T03:00:00+00:00",
    "fecha_modificacion": "2026-11-11T20:42:11+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.1725
   },
   "a3:-1036": {
@@ -9765,7 +9765,7 @@
    "fecha_liquidacion": "2026-11-13T03:00:00+00:00",
    "fecha_vencimiento": "2027-01-29T03:00:00+00:00",
    "fecha_modificacion": "2026-11-11T20:25:38+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.2108
   },
   "a3:-1037": {
@@ -9803,7 +9803,7 @@
    "fecha_liquidacion": "2026-11-13T03:00:00+00:00",
    "fecha_vencimiento": "2027-06-30T03:00:00+00:00",
    "fecha_modificacion": "2026-11-11T20:25:31+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.627
   },
   "a3:-1038": {
@@ -9841,7 +9841,7 @@
    "fecha_liquidacion": "2026-11-13T03:00:00+00:00",
    "fecha_vencimiento": "2028-06-30T03:00:00+00:00",
    "fecha_modificacion": "2026-11-11T20:42:18+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 1.629
   },
   "a3:-1039": {
@@ -9879,7 +9879,7 @@
    "fecha_liquidacion": "2026-11-13T03:00:00+00:00",
    "fecha_vencimiento": "2027-04-30T03:00:00+00:00",
    "fecha_modificacion": "2026-11-11T20:42:14+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.46
   },
   "cnv:3590701": {
@@ -9993,7 +9993,7 @@
    "fecha_liquidacion": "2026-11-13T03:00:00+00:00",
    "fecha_vencimiento": "2027-01-15T03:00:00+00:00",
    "fecha_modificacion": "2026-11-12T20:32:33+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.1725
   },
   "a3:-1043": {
@@ -10031,7 +10031,7 @@
    "fecha_liquidacion": "2026-11-13T03:00:00+00:00",
    "fecha_vencimiento": "2027-02-12T03:00:00+00:00",
    "fecha_modificacion": "2026-11-12T20:30:59+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.2491
   },
   "a3:-1044": {
@@ -10069,7 +10069,7 @@
    "fecha_liquidacion": "2026-11-13T03:00:00+00:00",
    "fecha_vencimiento": "2027-05-14T03:00:00+00:00",
    "fecha_modificacion": "2026-11-12T20:32:29+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.4983
   },
   "a3:-1045": {
@@ -10145,7 +10145,7 @@
    "fecha_liquidacion": "2026-11-13T03:00:00+00:00",
    "fecha_vencimiento": "2026-12-11T03:00:00+00:00",
    "fecha_modificacion": "2026-11-12T20:53:44+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.0767
   },
   "a3:-1034": {
@@ -10183,7 +10183,7 @@
    "fecha_liquidacion": "2026-11-16T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-16T03:00:00+00:00",
    "fecha_modificacion": "2026-11-20T18:41:29+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "a3:-1047": {
@@ -10221,7 +10221,7 @@
    "fecha_liquidacion": "2026-11-18T03:00:00+00:00",
    "fecha_vencimiento": "2028-05-18T03:00:00+00:00",
    "fecha_modificacion": "2026-11-16T21:11:37+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 1.4976
   },
   "a3:-1057": {
@@ -10259,7 +10259,7 @@
    "fecha_liquidacion": "2026-11-18T03:00:00+00:00",
    "fecha_vencimiento": "2030-11-18T03:00:00+00:00",
    "fecha_modificacion": "2026-11-16T21:05:29+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 4.0
   },
   "a3:-1049": {
@@ -10297,7 +10297,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": "2027-08-26T03:00:00+00:00",
    "fecha_modificacion": "2026-11-17T22:02:17+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.7666
   },
   "a3:-1050": {
@@ -10335,7 +10335,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": "2026-12-17T03:00:00+00:00",
    "fecha_modificacion": "2026-11-17T22:02:03+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.0767
   },
   "a3:-1051": {
@@ -10373,7 +10373,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": "2027-01-21T03:00:00+00:00",
    "fecha_modificacion": "2026-11-17T22:02:40+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.1725
   },
   "a3:-1052": {
@@ -10411,7 +10411,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": "2027-03-18T03:00:00+00:00",
    "fecha_modificacion": "2026-11-17T22:02:43+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.3258
   },
   "a3:-1053": {
@@ -10449,7 +10449,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": "2027-04-22T03:00:00+00:00",
    "fecha_modificacion": "2026-11-17T22:05:06+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.4216
   },
   "a3:-1068": {
@@ -10487,7 +10487,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-17T21:16:10+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1040": {
@@ -10525,7 +10525,7 @@
    "fecha_liquidacion": "2026-11-20T03:00:00+00:00",
    "fecha_vencimiento": "2027-01-29T03:00:00+00:00",
    "fecha_modificacion": "2026-11-17T20:40:54+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.1916
   },
   "a3:-1046": {
@@ -10563,7 +10563,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-19T03:00:00+00:00",
    "fecha_modificacion": "2026-11-17T20:30:15+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "a3:-1058": {
@@ -10601,7 +10601,7 @@
    "fecha_liquidacion": "2026-11-20T03:00:00+00:00",
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-19T21:59:06+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1063": {
@@ -10639,7 +10639,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": "2029-05-19T03:00:00+00:00",
    "fecha_modificacion": "2026-11-17T21:51:33+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.4969
   },
   "a3:-1061": {
@@ -10677,7 +10677,7 @@
    "fecha_liquidacion": "2026-11-20T03:00:00+00:00",
    "fecha_vencimiento": "2027-08-20T03:00:00+00:00",
    "fecha_modificacion": "2026-11-18T20:33:34+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.7474
   },
   "a3:-1062": {
@@ -10715,7 +10715,7 @@
    "fecha_liquidacion": "2026-11-20T03:00:00+00:00",
    "fecha_vencimiento": "2028-05-20T03:00:00+00:00",
    "fecha_modificacion": "2026-11-18T20:36:51+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 1.4976
   },
   "a3:-1054": {
@@ -10753,7 +10753,7 @@
    "fecha_liquidacion": "2026-11-24T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-24T03:00:00+00:00",
    "fecha_modificacion": "2026-11-19T20:39:48+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "a3:-1066": {
@@ -10791,7 +10791,7 @@
    "fecha_liquidacion": "2026-11-20T03:00:00+00:00",
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-20T15:41:24+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1071": {
@@ -10829,7 +10829,7 @@
    "fecha_liquidacion": "2026-11-25T03:00:00+00:00",
    "fecha_vencimiento": "2026-12-29T03:00:00+00:00",
    "fecha_modificacion": "2026-11-19T20:36:40+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.0931
   },
   "a3:-1048": {
@@ -10867,7 +10867,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": "2027-11-18T03:00:00+00:00",
    "fecha_modificacion": "2026-11-17T22:00:34+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.9966
   },
   "a3:-1059": {
@@ -10905,7 +10905,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-17T21:53:48+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "cnv:3595414": {
@@ -11019,7 +11019,7 @@
    "fecha_liquidacion": "2026-11-19T03:00:00+00:00",
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-18T21:42:05+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1055": {
@@ -11057,7 +11057,7 @@
    "fecha_liquidacion": "2026-11-24T03:00:00+00:00",
    "fecha_vencimiento": "2029-11-24T03:00:00+00:00",
    "fecha_modificacion": "2026-11-19T21:51:05+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 3.0007
   },
   "cnv:3596022": {
@@ -11133,7 +11133,7 @@
    "fecha_liquidacion": "2026-11-26T03:00:00+00:00",
    "fecha_vencimiento": "2028-02-26T03:00:00+00:00",
    "fecha_modificacion": "2026-11-24T22:05:16+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 1.2512
   },
   "a3:-1075": {
@@ -11171,7 +11171,7 @@
    "fecha_liquidacion": "2026-11-26T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-26T03:00:00+00:00",
    "fecha_modificacion": "2026-11-26T14:50:45+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "cnv:3595582": {
@@ -11285,7 +11285,7 @@
    "fecha_liquidacion": "2026-11-27T03:00:00+00:00",
    "fecha_vencimiento": "2029-05-27T03:00:00+00:00",
    "fecha_modificacion": "2026-11-25T21:08:45+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.4969
   },
   "a3:-1073": {
@@ -11323,7 +11323,7 @@
    "fecha_liquidacion": "2026-11-27T03:00:00+00:00",
    "fecha_vencimiento": "2028-02-27T03:00:00+00:00",
    "fecha_modificacion": "2026-11-25T21:09:36+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 1.2512
   },
   "a3:-1077": {
@@ -11361,7 +11361,7 @@
    "fecha_liquidacion": "2026-11-27T03:00:00+00:00",
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-25T21:48:25+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1078": {
@@ -11399,7 +11399,7 @@
    "fecha_liquidacion": "2026-11-26T03:00:00+00:00",
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-25T20:41:17+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1083": {
@@ -11437,7 +11437,7 @@
    "fecha_liquidacion": "2026-11-27T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-27T03:00:00+00:00",
    "fecha_modificacion": "2026-11-25T20:49:38+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "cnv:3596053": {
@@ -11513,7 +11513,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-25T12:06:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "a3:-983": {
@@ -11525,8 +11525,8 @@
    "emisor": "MINISTERIO DE ECONOMÍA",
    "tipo": "Pública",
    "categoria": "Deuda Publica",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "USD LINK",
    "moneda_monto": "USD LINK",
    "moneda_clase": "USD",
@@ -11551,7 +11551,7 @@
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": "2028-01-31T03:00:00+00:00",
    "fecha_modificacion": "2026-11-26T21:13:42+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 1.1691
   },
   "a3:-1014": {
@@ -11563,8 +11563,8 @@
    "emisor": "MINISTERIO DE ECONOMÍA",
    "tipo": "Pública",
    "categoria": "Deuda Publica",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "USD LINK",
    "moneda_monto": "USD LINK",
    "moneda_clase": "USD",
@@ -11589,7 +11589,7 @@
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": "2027-03-12T03:00:00+00:00",
    "fecha_modificacion": "2026-11-26T21:15:50+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.2793
   },
   "a3:-1015": {
@@ -11601,8 +11601,8 @@
    "emisor": "MINISTERIO DE ECONOMÍA",
    "tipo": "Pública",
    "categoria": "Deuda Publica",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "USD LINK",
    "moneda_monto": "USD LINK",
    "moneda_clase": "USD",
@@ -11627,7 +11627,7 @@
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": "2027-05-10T03:00:00+00:00",
    "fecha_modificacion": "2026-11-26T21:15:43+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.4408
   },
   "a3:-1070": {
@@ -11639,8 +11639,8 @@
    "emisor": "INDUSTRIAL AND COMMERCIAL BANK OF CHINA (ARGENTINA) S.A.U.",
    "tipo": "Privada - ON",
    "categoria": "ON Corporativa",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "ARS PESOS",
    "moneda_monto": "ARS PESOS",
    "moneda_clase": "ARS",
@@ -11664,8 +11664,8 @@
    "fecha_fin": "2026-11-26T19:00:00+00:00",
    "fecha_liquidacion": "2026-11-27T03:00:00+00:00",
    "fecha_vencimiento": "2027-11-27T03:00:00+00:00",
-   "fecha_modificacion": "2026-11-26T20:31:00+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "fecha_modificacion": "2026-11-27T19:43:33+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.9993
   },
   "a3:-1076": {
@@ -11677,8 +11677,8 @@
    "emisor": "TMF Trust Company (Argentina) S.A.",
    "tipo": "Privada – FF MEDIANO IMPACTO",
    "categoria": "Fideicomiso Financiero",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "ARS PESOS",
    "moneda_monto": "ARS PESOS",
    "moneda_clase": "ARS",
@@ -11703,7 +11703,7 @@
    "fecha_liquidacion": "2026-11-27T03:00:00+00:00",
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-26T21:25:44+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1079": {
@@ -11715,8 +11715,8 @@
    "emisor": "MINISTERIO DE ECONOMÍA",
    "tipo": "Pública",
    "categoria": "Deuda Publica",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "ARS PESOS",
    "moneda_monto": "ARS PESOS",
    "moneda_clase": "ARS",
@@ -11741,7 +11741,7 @@
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": "2027-05-10T03:00:00+00:00",
    "fecha_modificacion": "2026-11-26T21:00:48+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.4408
   },
   "a3:-1084": {
@@ -11753,8 +11753,8 @@
    "emisor": "TMF Trust Company (Argentina) S.A.",
    "tipo": "Privada – FF MEDIANO IMPACTO",
    "categoria": "Fideicomiso Financiero",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "ARS PESOS",
    "moneda_monto": "ARS PESOS",
    "moneda_clase": "ARS",
@@ -11778,8 +11778,8 @@
    "fecha_fin": "2026-11-26T19:00:00+00:00",
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": null,
-   "fecha_modificacion": "2026-11-26T21:16:22+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "fecha_modificacion": "2026-11-30T12:55:49+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1085": {
@@ -11791,11 +11791,11 @@
    "emisor": "BANCO DE SERVICIOS Y TRANSACCIONES S.A.",
    "tipo": "Privada – FF MEDIANO IMPACTO",
    "categoria": "Fideicomiso Financiero",
-   "estado": "Activa",
-   "estado_cod": "A",
-   "moneda": "USD LINK",
-   "moneda_monto": "USD LINK",
-   "moneda_clase": "USD",
+   "estado": "Finalizada",
+   "estado_cod": "F",
+   "moneda": "ARS PESOS",
+   "moneda_monto": "ARS PESOS",
+   "moneda_clase": "ARS",
    "monto_licitar": 19980000000.0,
    "monto_adjudicado": 19980000000.0,
    "ampliable_hasta": "NO AMPLIABLE",
@@ -11816,8 +11816,8 @@
    "fecha_fin": "2026-11-26T19:00:00+00:00",
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": null,
-   "fecha_modificacion": "2026-11-26T21:55:35+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "fecha_modificacion": "2026-11-30T21:23:54+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": null
   },
   "a3:-1086": {
@@ -11829,8 +11829,8 @@
    "emisor": "VMOS S.A.",
    "tipo": "Privada - ON",
    "categoria": "ON Corporativa",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "USD",
    "moneda_monto": "USD",
    "moneda_clase": "USD",
@@ -11855,7 +11855,7 @@
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": "2030-09-22T03:00:00+00:00",
    "fecha_modificacion": "2026-11-26T21:55:03+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 3.8111
   },
   "a3:-1088": {
@@ -11867,8 +11867,8 @@
    "emisor": "MINISTERIO DE ECONOMÍA",
    "tipo": "Pública",
    "categoria": "Deuda Publica",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "ARS PESOS",
    "moneda_monto": "ARS PESOS",
    "moneda_clase": "ARS",
@@ -11893,7 +11893,7 @@
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": "2027-07-16T03:00:00+00:00",
    "fecha_modificacion": "2026-11-26T20:52:24+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.6242
   },
   "a3:-1089": {
@@ -11905,8 +11905,8 @@
    "emisor": "MINISTERIO DE ECONOMÍA",
    "tipo": "Pública",
    "categoria": "Deuda Publica",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "ARS PESOS",
    "moneda_monto": "ARS PESOS",
    "moneda_clase": "ARS",
@@ -11931,7 +11931,7 @@
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": "2027-05-31T03:00:00+00:00",
    "fecha_modificacion": "2026-11-26T20:57:16+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.4983
   },
   "a3:-1090": {
@@ -11943,8 +11943,8 @@
    "emisor": "MINISTERIO DE ECONOMÍA",
    "tipo": "Pública",
    "categoria": "Deuda Publica",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "ARS PESOS",
    "moneda_monto": "ARS PESOS",
    "moneda_clase": "ARS",
@@ -11969,7 +11969,7 @@
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": "2028-06-30T03:00:00+00:00",
    "fecha_modificacion": "2026-11-26T20:59:20+00:00",
-   "consultado": "2026-11-26T22:12:56+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 1.5825
   },
   "cnv:3597089": {
@@ -12007,7 +12007,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-27T19:28:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "cnv:3596881": {
@@ -12045,7 +12045,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-27T13:18:00+00:00",
-   "consultado": "2026-11-27T21:53:25+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
    "plazo_anios": null
   },
   "a3:-1065": {
@@ -12057,8 +12057,8 @@
    "emisor": "C&C MEDICAL’S S.A.",
    "tipo": "Privada - ON/VCP BAJO IMPACTO",
    "categoria": "ON PyME CNV",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "ARS PESOS",
    "moneda_monto": "ARS PESOS",
    "moneda_clase": "ARS",
@@ -12083,7 +12083,7 @@
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": "2028-11-30T03:00:00+00:00",
    "fecha_modificacion": "2026-11-27T20:50:09+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "a3:-1091": {
@@ -12092,11 +12092,11 @@
    "clave": "a3:-1091",
    "enlace": "",
    "titulo": "ON BAJO IMPACTO SCUDERIA SERIE I",
-   "emisor": "",
+   "emisor": "SCUDERIA S.A.",
    "tipo": "Privada - ON/VCP BAJO IMPACTO",
    "categoria": "ON PyME CNV",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "ARS PESOS",
    "moneda_monto": "ARS PESOS",
    "moneda_clase": "ARS",
@@ -12120,8 +12120,8 @@
    "fecha_fin": "2026-11-27T19:00:00+00:00",
    "fecha_liquidacion": "2026-12-01T03:00:00+00:00",
    "fecha_vencimiento": "2028-12-01T03:00:00+00:00",
-   "fecha_modificacion": "2026-11-27T21:08:51+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "fecha_modificacion": "2026-11-30T19:34:26+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 2.0014
   },
   "a3:-1093": {
@@ -12133,8 +12133,8 @@
    "emisor": "PROVINCIA DEL CHUBUT - MINISTERIO DE ECONOMIA Y CREDITO PUBLICO",
    "tipo": "Pública",
    "categoria": "Deuda Publica",
-   "estado": "Activa",
-   "estado_cod": "A",
+   "estado": "Finalizada",
+   "estado_cod": "F",
    "moneda": "ARS PESOS",
    "moneda_monto": "ARS PESOS",
    "moneda_clase": "ARS",
@@ -12159,7 +12159,7 @@
    "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
    "fecha_vencimiento": "2027-04-19T03:00:00+00:00",
    "fecha_modificacion": "2026-11-27T21:08:17+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 0.3833
   },
   "a3:-500": {
@@ -12197,8 +12197,350 @@
    "fecha_liquidacion": "2026-11-27T03:00:00+00:00",
    "fecha_vencimiento": "2029-11-27T03:00:00+00:00",
    "fecha_modificacion": "2026-11-26T12:44:27+00:00",
-   "consultado": "2026-11-27T21:53:12+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
    "plazo_anios": 3.0007
+  },
+  "a3:-1074": {
+   "id": -1074,
+   "fuente": "a3",
+   "clave": "a3:-1074",
+   "enlace": "",
+   "titulo": "ON HIJOS DE SALVADOR MUÑOZ CLASE V SERIE I",
+   "emisor": "HIJOS DE SALVADOR MUÑOZ S.A.",
+   "tipo": "Privada - ON",
+   "categoria": "ON Corporativa",
+   "estado": "Activa",
+   "estado_cod": "A",
+   "moneda": "USD",
+   "moneda_monto": "USD",
+   "moneda_clase": "USD",
+   "monto_licitar": 7000000.0,
+   "monto_adjudicado": null,
+   "ampliable_hasta": "V/N US$ 8.294.586",
+   "valor_corte": "TASA DE CORTE: %",
+   "tasa_corte": null,
+   "desierta": false,
+   "variable_licitar": "TASA",
+   "sistema_adjudicacion": "Holandés",
+   "duration": "",
+   "plazo_especie": "",
+   "industria": "",
+   "colocador": "BANCO SANTANDER ARGENTINA S.A. BANCO DE GALICIA Y BUENOS AIRES S.A. ALLARIA S.A. GMC VALORES S.A. MACRO SECURITIES S.A.U.",
+   "liquidador": "Clear",
+   "rueda": "ALLA",
+   "modalidad": "Abierta",
+   "observaciones": "Las Obligaciones Negociables Clase V Serie I serán Suscriptas e Integradas únicamente en especie, mediante la entrega de las Obligaciones Negociables Clase III Serie II",
+   "fecha_inicio": "2026-12-01T13:00:00+00:00",
+   "fecha_fin": "2026-12-01T19:00:00+00:00",
+   "fecha_liquidacion": "2026-12-04T03:00:00+00:00",
+   "fecha_vencimiento": "2028-12-04T03:00:00+00:00",
+   "fecha_modificacion": "2026-11-30T20:57:52+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
+   "plazo_anios": 2.0014
+  },
+  "a3:-1092": {
+   "id": -1092,
+   "fuente": "a3",
+   "clave": "a3:-1092",
+   "enlace": "",
+   "titulo": "ON BAJO IMPACTO LABORATORIO VARIFARMA SERIE I",
+   "emisor": "LABORATORIO VARIFARMA S.A.",
+   "tipo": "Privada - ON/VCP BAJO IMPACTO",
+   "categoria": "ON PyME CNV",
+   "estado": "Activa",
+   "estado_cod": "A",
+   "moneda": "ARS PESOS",
+   "moneda_monto": "ARS PESOS",
+   "moneda_clase": "ARS",
+   "monto_licitar": 2500000000.0,
+   "monto_adjudicado": null,
+   "ampliable_hasta": "5.000.000.000",
+   "valor_corte": "MARGEN DE CORTE: %",
+   "tasa_corte": null,
+   "desierta": false,
+   "variable_licitar": "MARGEN",
+   "sistema_adjudicacion": "Holandés",
+   "duration": "",
+   "plazo_especie": "",
+   "industria": "",
+   "colocador": "BANCO DE GALICIA Y BUENOS AIRES S.A.",
+   "liquidador": "Clear",
+   "rueda": "OBI1",
+   "modalidad": "Abierta",
+   "observaciones": "Las Obligaciones Negociables Serie I serán Suscriptas, Integradas y Pagaderas en Pesos",
+   "fecha_inicio": "2026-12-01T13:00:00+00:00",
+   "fecha_fin": "2026-12-01T19:00:00+00:00",
+   "fecha_liquidacion": "2026-12-03T03:00:00+00:00",
+   "fecha_vencimiento": "2028-12-03T03:00:00+00:00",
+   "fecha_modificacion": "2026-11-30T19:56:49+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
+   "plazo_anios": 2.0014
+  },
+  "a3:-1095": {
+   "id": -1095,
+   "fuente": "a3",
+   "clave": "a3:-1095",
+   "enlace": "",
+   "titulo": "LETRAS DEL TESORO DE LA PROVINCIA DE RIO NEGRO SERIE II 2026",
+   "emisor": "Provincia de Rio Negro",
+   "tipo": "Pública",
+   "categoria": "Deuda Publica",
+   "estado": "Activa",
+   "estado_cod": "A",
+   "moneda": "ARS PESOS",
+   "moneda_monto": "ARS PESOS",
+   "moneda_clase": "ARS",
+   "monto_licitar": 30000000000.0,
+   "monto_adjudicado": null,
+   "ampliable_hasta": "EL MONTO MÁXIMO EN CIRCULACIÓN AUTORIZADO DEL PROGRAMA",
+   "valor_corte": "MARGEN DE CORTE: %",
+   "tasa_corte": null,
+   "desierta": false,
+   "variable_licitar": "MARGEN",
+   "sistema_adjudicacion": "Holandés",
+   "duration": "",
+   "plazo_especie": "",
+   "industria": "",
+   "colocador": "BANCO PATAGONIA S.A. BANCO HIPOTECARIO S.A. BANCO DE LA NACION ARGENTINA PUENTE HNOS. S.A. BANCO DE SERVICIOS Y TRANSACCIONES S.A.U. BACS BANCO DE CREDITO y SECURITIZACION S.A. ADCAP SECURITIES ARGENTINA S.A.",
+   "liquidador": "Clear",
+   "rueda": "BPAT",
+   "modalidad": "Abierta",
+   "observaciones": "Las Letras del Tesoro Serie II 2026 deberán ser suscriptas e integradas: i) en efectivo, en Pesos; y/o, (ii) en especie, mediante la entrega de las Letras del Tesoro Serie I 2025",
+   "fecha_inicio": "2026-12-01T13:00:00+00:00",
+   "fecha_fin": "2026-12-01T19:00:00+00:00",
+   "fecha_liquidacion": "2026-12-03T03:00:00+00:00",
+   "fecha_vencimiento": "2027-12-03T03:00:00+00:00",
+   "fecha_modificacion": "2026-11-27T21:50:14+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
+   "plazo_anios": 0.9993
+  },
+  "a3:-1099": {
+   "id": -1099,
+   "fuente": "a3",
+   "clave": "a3:-1099",
+   "enlace": "",
+   "titulo": "ON MERCADO PAGO SERVICIOS DE PROCESAMIENTO CLASE 9",
+   "emisor": "MERCADO PAGO SERVICIOS DE PROCESAMIENTO S.R.L.",
+   "tipo": "Privada - ON",
+   "categoria": "ON Corporativa",
+   "estado": "Activa",
+   "estado_cod": "A",
+   "moneda": "ARS PESOS",
+   "moneda_monto": "ARS PESOS",
+   "moneda_clase": "ARS",
+   "monto_licitar": 60000000000.0,
+   "monto_adjudicado": null,
+   "ampliable_hasta": "EL MONTO MÁXIMO DISPONIBLE",
+   "valor_corte": "MARGEN DE CORTE: %",
+   "tasa_corte": null,
+   "desierta": false,
+   "variable_licitar": "MARGEN",
+   "sistema_adjudicacion": "Holandés",
+   "duration": "",
+   "plazo_especie": "",
+   "industria": "",
+   "colocador": "BANCO BBVA ARGENTINA S.A. INDUSTRIAL VALORES S.A. BANCO PATAGONIA S.A. MACRO SECURITIES S.A.U. ALLARIA S.A.",
+   "liquidador": "Clear",
+   "rueda": "INDU",
+   "modalidad": "Abierta",
+   "observaciones": "Las Obligaciones Negociables Clase 9 serán Suscriptas, Integradas y Pagaderas en Pesos",
+   "fecha_inicio": "2026-12-01T13:00:00+00:00",
+   "fecha_fin": "2026-12-01T19:00:00+00:00",
+   "fecha_liquidacion": "2026-12-03T03:00:00+00:00",
+   "fecha_vencimiento": "2027-12-03T03:00:00+00:00",
+   "fecha_modificacion": "2026-11-30T15:44:15+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
+   "plazo_anios": 0.9993
+  },
+  "a3:-1100": {
+   "id": -1100,
+   "fuente": "a3",
+   "clave": "a3:-1100",
+   "enlace": "",
+   "titulo": "ON HIJOS DE SALVADOR MUÑOZ CLASE V SERIE II",
+   "emisor": "HIJOS DE SALVADOR MUÑOZ S.A.",
+   "tipo": "Privada - ON",
+   "categoria": "ON Corporativa",
+   "estado": "Activa",
+   "estado_cod": "A",
+   "moneda": "USD",
+   "moneda_monto": "USD",
+   "moneda_clase": "USD",
+   "monto_licitar": 7000000.0,
+   "monto_adjudicado": null,
+   "ampliable_hasta": "V/N US$ 15.000.000",
+   "valor_corte": "TASA DE CORTE: %",
+   "tasa_corte": null,
+   "desierta": false,
+   "variable_licitar": "TASA",
+   "sistema_adjudicacion": "Holandés",
+   "duration": "",
+   "plazo_especie": "",
+   "industria": "",
+   "colocador": "BANCO SANTANDER ARGENTINA S.A. BANCO DE GALICIA Y BUENOS AIRES S.A. ALLARIA S.A. GMC VALORES S.A. MACRO SECURITIES S.A.U.",
+   "liquidador": "Clear",
+   "rueda": "ALLA",
+   "modalidad": "Abierta",
+   "observaciones": "Las Obligaciones Negociables Clase V Serie II serán Suscriptas e Integradas en: (i) efectivo, en Dólares Estadounidenses en la República Argentina (Dólar MEP) y/o (ii) en especie, mediante la entrega de las Obligaciones Negociables Clase IV conforme a la Relación de Canje de la Serie II",
+   "fecha_inicio": "2026-12-01T13:00:00+00:00",
+   "fecha_fin": "2026-12-01T19:00:00+00:00",
+   "fecha_liquidacion": "2026-12-04T03:00:00+00:00",
+   "fecha_vencimiento": "2028-12-04T03:00:00+00:00",
+   "fecha_modificacion": "2026-11-30T20:59:17+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
+   "plazo_anios": 2.0014
+  },
+  "cnv:3597736": {
+   "id": "3597736",
+   "fuente": "cnv",
+   "clave": "cnv:3597736",
+   "enlace": "https://aif2.cnv.gov.ar/Presentations/publicview/7DD88F49-CAB3-4598-8C73-6616409F08F7",
+   "titulo": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - SE INFORMA AL PÚBLICO INVERSOR COMO HECHO RELEVANTE QUE LA COMPAÑÍA NO EFECTUARÁ EL PAGO DE (I) EL SERVICIO DE RENTA N° 11 DE LAS OBLIGACIONES NEGOCIABLES CLASE VIII (LAS “OBLIGACIONES NEGOCIABLES”),",
+   "emisor": "TANGO ENERGY ARGENTINA S.A..",
+   "tipo": "CNV - ON",
+   "categoria": "ON Corporativa",
+   "estado": "Anunciada",
+   "estado_cod": "N",
+   "moneda": "",
+   "moneda_monto": "",
+   "moneda_clase": "",
+   "monto_licitar": null,
+   "monto_adjudicado": null,
+   "ampliable_hasta": "",
+   "valor_corte": "",
+   "tasa_corte": null,
+   "desierta": false,
+   "variable_licitar": "",
+   "sistema_adjudicacion": "",
+   "duration": "",
+   "plazo_especie": "",
+   "industria": "",
+   "colocador": "",
+   "liquidador": "",
+   "rueda": "",
+   "modalidad": "",
+   "observaciones": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - SE INFORMA AL PÚBLICO INVERSOR COMO HECHO RELEVANTE QUE LA COMPAÑÍA NO EFECTUARÁ EL PAGO DE (I) EL SERVICIO DE RENTA N° 11 DE LAS OBLIGACIONES NEGOCIABLES CLASE VIII (LAS “OBLIGACIONES NEGOCIABLES”),",
+   "fecha_inicio": "2026-11-30T19:32:00+00:00",
+   "fecha_fin": null,
+   "fecha_liquidacion": null,
+   "fecha_vencimiento": null,
+   "fecha_modificacion": "2026-11-30T19:32:00+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
+   "plazo_anios": null
+  },
+  "cnv:3597538": {
+   "id": "3597538",
+   "fuente": "cnv",
+   "clave": "cnv:3597538",
+   "enlace": "https://aif2.cnv.gov.ar/Presentations/publicview/2FCC1464-5D04-4C75-B40B-E4024C56B6F4",
+   "titulo": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE INFORMANDO CIERRE DE PERÍODO DE CONVERSION - OBLIGACIONES NEGOCIABLES CONVERTIBLES CLASE I",
+   "emisor": "FIPLASTO S.A..",
+   "tipo": "CNV - ON",
+   "categoria": "ON Corporativa",
+   "estado": "Anunciada",
+   "estado_cod": "N",
+   "moneda": "",
+   "moneda_monto": "",
+   "moneda_clase": "",
+   "monto_licitar": null,
+   "monto_adjudicado": null,
+   "ampliable_hasta": "",
+   "valor_corte": "",
+   "tasa_corte": null,
+   "desierta": false,
+   "variable_licitar": "",
+   "sistema_adjudicacion": "",
+   "duration": "",
+   "plazo_especie": "",
+   "industria": "",
+   "colocador": "",
+   "liquidador": "",
+   "rueda": "",
+   "modalidad": "",
+   "observaciones": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - HECHO RELEVANTE INFORMANDO CIERRE DE PERÍODO DE CONVERSION - OBLIGACIONES NEGOCIABLES CONVERTIBLES CLASE I",
+   "fecha_inicio": "2026-11-30T17:03:00+00:00",
+   "fecha_fin": null,
+   "fecha_liquidacion": null,
+   "fecha_vencimiento": null,
+   "fecha_modificacion": "2026-11-30T17:03:00+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
+   "plazo_anios": null
+  },
+  "cnv:3597283": {
+   "id": "3597283",
+   "fuente": "cnv",
+   "clave": "cnv:3597283",
+   "enlace": "https://aif2.cnv.gov.ar/Presentations/publicview/BC432817-F584-4687-B89B-CDB077466887",
+   "titulo": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - CERTIFICADO PERIÓDICO DE CUMPLIMIENTO - ON SERIE I (MI)",
+   "emisor": "TECNOVAX S.A..",
+   "tipo": "CNV - ON",
+   "categoria": "ON Corporativa",
+   "estado": "Anunciada",
+   "estado_cod": "N",
+   "moneda": "",
+   "moneda_monto": "",
+   "moneda_clase": "",
+   "monto_licitar": null,
+   "monto_adjudicado": null,
+   "ampliable_hasta": "",
+   "valor_corte": "",
+   "tasa_corte": null,
+   "desierta": false,
+   "variable_licitar": "",
+   "sistema_adjudicacion": "",
+   "duration": "",
+   "plazo_especie": "",
+   "industria": "",
+   "colocador": "",
+   "liquidador": "",
+   "rueda": "",
+   "modalidad": "",
+   "observaciones": "INFORMACIÓN RELEVANTE RELATIVA A INSTRUMENTOS - CERTIFICADO PERIÓDICO DE CUMPLIMIENTO - ON SERIE I (MI)",
+   "fecha_inicio": "2026-11-30T11:13:00+00:00",
+   "fecha_fin": null,
+   "fecha_liquidacion": null,
+   "fecha_vencimiento": null,
+   "fecha_modificacion": "2026-11-30T11:13:00+00:00",
+   "consultado": "2026-12-01T03:43:43+00:00",
+   "plazo_anios": null
+  },
+  "a3:-1087": {
+   "id": -1087,
+   "fuente": "a3",
+   "clave": "a3:-1087",
+   "enlace": "",
+   "titulo": "LETRA DEL TESORO NACIONAL CAPITALIZABLE EN PESOS CON VTO. 16/02/2027 (S16F7) - NUEVA",
+   "emisor": "MINISTERIO DE ECONOMÍA",
+   "tipo": "Pública",
+   "categoria": "Deuda Publica",
+   "estado": "Finalizada",
+   "estado_cod": "F",
+   "moneda": "ARS PESOS",
+   "moneda_monto": "ARS PESOS",
+   "moneda_clase": "ARS",
+   "monto_licitar": 1.0,
+   "monto_adjudicado": 7000000000000.0,
+   "ampliable_hasta": "El monto máximo autorizado por la normativa vigente.",
+   "valor_corte": "TEM DE CORTE: 2.20%",
+   "tasa_corte": 2.2,
+   "desierta": false,
+   "variable_licitar": "TEM",
+   "sistema_adjudicacion": "Holandés",
+   "duration": "N/A",
+   "plazo_especie": "",
+   "industria": "",
+   "colocador": "MINISTERIO DE ECONOMÍA",
+   "liquidador": "CRYL",
+   "rueda": "LIC3",
+   "modalidad": "Ciega",
+   "observaciones": "Las entidades que carguen ofertas en estos Tramos No Competitivos, solo podrán hacer una orden por CUIL o CUIT de Clientes. Se aceptará una única oferta por inversor y deberá ser menor o igual a un monto de VNO $ 50.000.000. Los Tramos Competitivos estarán destinados a: i) Personas Físicas o Jurídicas por montos mayores a VNO $ 50.000.000, y ii) a todo otro tipo de inversor, que por sus características fue excluido del Tramo No Competitivo, con una oferta mínima de VNO $ 1.000.000, y no tendrán limitación de monto máximo a ofertar. Para más información ver el aviso adjunto",
+   "fecha_inicio": "2026-11-26T13:00:00+00:00",
+   "fecha_fin": "2026-11-26T18:00:00+00:00",
+   "fecha_liquidacion": "2026-11-30T03:00:00+00:00",
+   "fecha_vencimiento": "2027-02-16T03:00:00+00:00",
+   "fecha_modificacion": "2026-11-27T14:30:39+00:00",
+   "consultado": "2026-12-01T03:43:30+00:00",
+   "plazo_anios": 0.2136
   }
  }
 }

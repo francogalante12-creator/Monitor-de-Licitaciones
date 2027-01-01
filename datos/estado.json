@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-31T20:30:51+00:00",
+ "actualizado": "2027-01-01T01:53:04+00:00",
  "licitaciones": {
   "cnv:3571104": {
    "id": "3571104",
@@ -8815,7 +8815,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-02T12:16:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:202611021214-invernea-proteina-pyme-serie-3": {
@@ -8853,7 +8853,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-02T12:14:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:202611021213-invernea-proteina-pyme-serie-2": {
@@ -8891,7 +8891,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-02T12:13:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:202611021212-invernea-proteina-pyme-serie-i": {
@@ -8929,7 +8929,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-02T12:12:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:202611021211-fideicomiso-financiero-invernea-ganadero": {
@@ -8967,7 +8967,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-11-02T12:11:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:3588437": {
@@ -12691,7 +12691,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-12-01T21:06:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:3598684": {
@@ -12919,7 +12919,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-12-01T12:08:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:202612011207-invernea-proteina-pyme-serie-3": {
@@ -12957,7 +12957,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-12-01T12:07:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:202612011205-invernea-proteina-pyme-serie-2": {
@@ -12995,7 +12995,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-12-01T12:05:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:202612011203-invernea-proteina-pyme-serie-i": {
@@ -13033,7 +13033,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-12-01T12:03:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:202612011202-fideicomiso-financiero-invernea-ganadero": {
@@ -13071,7 +13071,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-12-01T12:02:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "a3:-1096": {
@@ -16187,7 +16187,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-12-29T18:59:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   },
   "cnv:3607202": {
@@ -16225,7 +16225,7 @@
    "fecha_liquidacion": null,
    "fecha_vencimiento": null,
    "fecha_modificacion": "2026-12-30T19:19:00+00:00",
-   "consultado": "2026-12-31T20:30:50+00:00",
+   "consultado": "2027-01-01T01:53:04+00:00",
    "plazo_anios": null
   }
  }
